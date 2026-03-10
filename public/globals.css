@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+  --input-background-color: #F2F1F6;
+  --primary-background-color: #FFFFFF;
+  --text-secondary-color: #545454;
+  --text-sub-color: #54545480;
+  --button-disabled-color: #0000001A;
+  --label_color: #000000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('../public/fonts/subset-CodeNext-SemiBold.eot');
+  src:
+    url('../public/fonts/subset-CodeNext-SemiBold.woff2') format('woff2'),
+    url('../public/fonts/subset-CodeNext-SemiBold.woff') format('woff'),
+    url('../public/fonts/subset-CodeNext-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  padding: 0;
+  margin: 0;
+  display: block;
+  font-family: 'Code Next';
+  font-size: 14px;
+  line-height: 1.72;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: break-word;
+}
+
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Code Next';
+  font-style: normal;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 72px;
+  letter-spacing: -0.048em;
+  text-transform: uppercase;
+  color: #161e34;
+}
+
+h2 {
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.04em;
+  color: #161e34;
+}
+
+h3 {
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.048em;
+  color: #161e34;
+}
+
+h4 {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.032em;
+}
+
+h5 {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.024em;
+}
+
+h6 {
+  font-size: 14px;
+  line-height: 24px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 26px;
+  font-family: 'Code Next';
+  font-style: normal;
+  font-weight: normal;
+  color: #5b698e;
+  margin: 0;
+}
+
+.btn-primary {
+  background-color: #514EFF;
+}
